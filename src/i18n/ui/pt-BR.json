@@ -159,5 +159,14 @@
   "article.reading": "{minutes} min de leitura",
   "article.tags": "Assuntos",
   "article.related-guides": "Mais guias",
-  "article.published": "Publicado"
+  "article.published": "Publicado",
+  "shot.apps": "A tela Apps e rede do IbexWall: cada programa visto conectando, com o modo dele",
+  "shot.dns": "A tela DNS seguro do IbexWall: provedor, bloqueio e contadores",
+  "shot.firewall": "A tela Firewall do IbexWall: o que escuta, e as portas permitidas",
+  "shot.assistant": "A tela Assistente do IbexWall: ligando um assistente de IA com escopos",
+  "screens.title": "As telas onde você vai viver",
+  "hero.chip.free": "Livre e de código aberto",
+  "hero.chip.private": "Sem telemetria",
+  "hero.chip.lang": "Cinco idiomas",
+  "hero.chip.signed": "Versões assinadas"
 }

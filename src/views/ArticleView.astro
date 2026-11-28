@@ -16,7 +16,13 @@ const path = `articles/${article.slug}`;
 const available = LOCALES.filter((l) => articles(l).find((a) => a.slug === article.slug)?.translated);
 const related = article.related.map((id) => CATALOG.items.find((i) => i.id === id)).filter(Boolean);
 /** Three other guides, the ones sharing the most tags first. */
-const more: Article[] = [];
+const more = articles(locale)
+  .filter((a) => a.slug !== article.slug)
+  .sort((a, b) => {
+    const score = (x: { tags: string[] }) => x.tags.filter((tag) => article.tags.includes(tag)).length;
+    return score(b) - score(a);
+  })
+  .slice(0, 3);
 const graph = [
   {
     '@type': 'Article',

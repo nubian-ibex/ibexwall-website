@@ -159,5 +159,14 @@
   "article.reading": "{minutes} Min. Lesezeit",
   "article.tags": "Themen",
   "article.related-guides": "Mehr Anleitungen",
-  "article.published": "Veröffentlicht"
+  "article.published": "Veröffentlicht",
+  "shot.apps": "Der Bildschirm Apps und Netz von IbexWall: jedes Programm beim Verbinden, mit seinem Modus",
+  "shot.dns": "Der Bildschirm Sichereres DNS von IbexWall: Anbieter, Blockierung und Zähler",
+  "shot.firewall": "Der Bildschirm Firewall von IbexWall: was lauscht, und die erlaubten Ports",
+  "shot.assistant": "Der Bildschirm Assistent von IbexWall: einen KI-Assistenten mit Umfängen verbinden",
+  "screens.title": "Die Bildschirme, in denen Sie leben werden",
+  "hero.chip.free": "Frei und quelloffen",
+  "hero.chip.private": "Keine Telemetrie",
+  "hero.chip.lang": "Fünf Sprachen",
+  "hero.chip.signed": "Signierte Releases"
 }

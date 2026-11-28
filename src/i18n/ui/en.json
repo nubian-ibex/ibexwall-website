@@ -159,5 +159,14 @@
   "article.reading": "{minutes} min read",
   "article.tags": "Topics",
   "article.related-guides": "More guides",
-  "article.published": "Published"
+  "article.published": "Published",
+  "shot.apps": "The IbexWall Apps and network screen: every program seen connecting, with its mode",
+  "shot.dns": "The IbexWall Secure DNS screen: the provider, blocking and the counters",
+  "shot.firewall": "The IbexWall Firewall screen: what listens, and the allowed ports",
+  "shot.assistant": "The IbexWall Assistant screen: connecting an AI assistant with scopes",
+  "screens.title": "The screens you will live in",
+  "hero.chip.free": "Free and open source",
+  "hero.chip.private": "No telemetry",
+  "hero.chip.lang": "Five languages",
+  "hero.chip.signed": "Signed releases"
 }

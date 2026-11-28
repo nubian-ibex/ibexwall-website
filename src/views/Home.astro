@@ -56,8 +56,14 @@ const graph = [
           <a class="btn ghost" href={href(locale, 'hardening')}>{t(locale, 'hero.cta2')}</a>
         </div>
         <p class="note">{t(locale, 'hero.note')}</p>
+        <ul class="chips hero-chips" aria-label={t(locale, 'hero.title')}>
+          <li class="chip">{t(locale, 'hero.chip.free')}</li>
+          <li class="chip">{t(locale, 'hero.chip.private')}</li>
+          <li class="chip">{t(locale, 'hero.chip.signed')}</li>
+          <li class="chip">{t(locale, 'hero.chip.lang')}</li>
+        </ul>
       </div>
-      <figure class="shot">
+      <figure class="shot hero-shot">
         <img src={shot(locale, 'overview')} alt={t(locale, 'shot.overview')} width="1280" height="800" fetchpriority="high" />
       </figure>
     </div>
@@ -96,6 +102,26 @@ const graph = [
       <figure class="shot" style="margin-top:1.6rem">
         <img src={shot(locale, 'hardening')} alt={t(locale, 'shot.hardening')} width="1280" height="800" loading="lazy" />
       </figure>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="wrap">
+      <h2>{t(locale, 'screens.title')}</h2>
+      <ul class="grid screens">
+        <li class="card">
+          <img src={shot(locale, 'apps')} alt={t(locale, 'shot.apps')} width="1280" height="800" loading="lazy" />
+          <p class="note">{t(locale, 'feature.ai.title')}</p>
+        </li>
+        <li class="card">
+          <img src={shot(locale, 'dns')} alt={t(locale, 'shot.dns')} width="1280" height="800" loading="lazy" />
+          <p class="note">{t(locale, 'feature.dns.title')}</p>
+        </li>
+        <li class="card">
+          <img src={shot(locale, 'firewall')} alt={t(locale, 'shot.firewall')} width="1280" height="800" loading="lazy" />
+          <p class="note">{t(locale, 'feature.firewall.title')}</p>
+        </li>
+      </ul>
     </div>
   </section>
 
