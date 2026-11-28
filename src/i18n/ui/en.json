@@ -143,5 +143,18 @@
   "breadcrumb.label": "You are here",
   "shot.overview": "The IbexWall overview screen: a security score and the recommendations to improve it",
   "shot.hardening": "The IbexWall Hardening screen: settings to tick, each with what it can break, and a plan to review",
-  "download.cta.source": "Source code on GitHub"
+  "download.cta.source": "Source code on GitHub",
+  "editions.title": "Two editions, one protection",
+  "editions.free": "Free",
+  "editions.free.text": "Every security feature, with no usage restrictions: firewall, per-program control, secure DNS, hardening, updates, endpoint checks, VPN with a kill switch, compliance and the 32 plugins. Free software under GPL-3.0-or-later, forever.",
+  "editions.ent": "Enterprise",
+  "editions.ent.text": "Everything in the Free edition, plus what a team needs around it: centralised configuration with signed policy and locks, a self-hosted web control panel for IT teams, and signed reports per device.",
+  "editions.ent.state": "In preparation; the managed-mode contracts are already shipped.",
+  "editions.both": "The enterprise edition adds nothing to what protects a computer. Every security feature is in both editions, with no restrictions on either.",
+  "editions.docs": "Read how managed mode works",
+  "editions.amivuln.title": "Also free, also open source",
+  "editions.amivuln.text": "Amivuln scans a Linux machine for known CVEs, locally, with static binaries and packages. From the same project, under the same terms: free software, no telemetry.",
+  "editions.amivuln.cta": "Amivuln on GitHub",
+  "footer.amivuln": "Amivuln, CVE scanning (free, open source)",
+  "article.reading": "{ $minutes } min read"
 }

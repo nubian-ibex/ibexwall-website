@@ -560,3 +560,32 @@ details.faq p {
   margin-top: 1.8rem;
   color: var(--muted);
 }
+
+/* Two editions: the same protection, what a team adds around it. */
+.editions {
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+  align-items: stretch;
+}
+.edition h3 {
+  margin-top: 0;
+}
+.edition.ent {
+  border-color: var(--primary);
+}
+.edition .note {
+  color: var(--muted);
+}
+.emphasis {
+  font-weight: 600;
+  color: var(--primary-strong);
+  max-width: var(--read);
+}
+.editions-more {
+  margin-top: 1.2rem;
+}
+.amivuln {
+  margin-top: 1.6rem;
+}
+.amivuln h3 {
+  margin-top: 0;
+}

@@ -138,6 +138,32 @@ const graph = [
     </div>
   </section>
 
+  <section class="block">
+    <div class="wrap">
+      <h2>{t(locale, 'editions.title')}</h2>
+      <ul class="grid editions">
+        <li class="card edition">
+          <h3>{t(locale, 'editions.free')}</h3>
+          <p>{t(locale, 'editions.free.text')}</p>
+        </li>
+        <li class="card edition ent">
+          <h3>{t(locale, 'editions.ent')}</h3>
+          <p>{t(locale, 'editions.ent.text')}</p>
+          <p class="note">{t(locale, 'editions.ent.state')}</p>
+        </li>
+      </ul>
+      <p class="read emphasis">{t(locale, 'editions.both')}</p>
+      <div class="editions-more">
+        <a class="btn ghost" href="https://docs.ibexwall.com">{t(locale, 'editions.docs')}</a>
+      </div>
+      <aside class="card amivuln">
+        <h3>{t(locale, 'editions.amivuln.title')}</h3>
+        <p>{t(locale, 'editions.amivuln.text')}</p>
+        <p><a href="https://github.com/nubian-ibex/amivuln">{t(locale, 'editions.amivuln.cta')}</a></p>
+      </aside>
+    </div>
+  </section>
+
   <section class="block alt">
     <div class="wrap read">
       <h2>{t(locale, 'faq.title')}</h2>

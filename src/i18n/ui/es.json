@@ -143,5 +143,18 @@
   "breadcrumb.label": "Estás aquí",
   "shot.overview": "La pantalla de resumen de IbexWall: una puntuación de seguridad y las recomendaciones para mejorarla",
   "shot.hardening": "La pantalla de Refuerzo de IbexWall: ajustes para marcar, cada uno con lo que puede romper, y un plan para revisar",
-  "download.cta.source": "Código fuente en GitHub"
+  "download.cta.source": "Código fuente en GitHub",
+  "editions.title": "Dos ediciones, una protección",
+  "editions.free": "Gratuita",
+  "editions.free.text": "Todas las funciones de seguridad, sin restricciones de uso: cortafuegos, control por programa, DNS seguro, endurecimiento, actualizaciones, protección de endpoint, VPN con kill switch, cumplimiento y los 32 plugins. Software libre bajo GPL-3.0-or-later, para siempre.",
+  "editions.ent": "Enterprise",
+  "editions.ent.text": "Todo lo de la edición Gratuita, más lo que un equipo necesita alrededor: configuración centralizada con política firmada y bloqueos, un panel web autoalojado para equipos de TI, e informes firmados por dispositivo.",
+  "editions.ent.state": "En preparación; los contratos del modo gestionado ya están entregados.",
+  "editions.both": "La edición enterprise no añade nada a lo que protege el ordenador. Todas las funciones de seguridad están en ambas ediciones, sin restricciones en ninguna.",
+  "editions.docs": "Vea cómo funciona el modo gestionado",
+  "editions.amivuln.title": "También gratuita, también de código abierto",
+  "editions.amivuln.text": "Amivuln busca CVE conocidos en una máquina Linux, localmente, con binarios estáticos y paquetes. Del mismo proyecto, bajo las mismas reglas: software libre, sin telemetría.",
+  "editions.amivuln.cta": "Amivuln en GitHub",
+  "footer.amivuln": "Amivuln, búsqueda de CVE (gratuita, de código abierto)",
+  "article.reading": "{ $minutes } min de lectura"
 }
