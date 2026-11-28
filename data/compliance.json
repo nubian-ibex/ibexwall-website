@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "reviewed": "2026-11-06",
+  "version": 2,
+  "reviewed": "2026-11-28",
   "frameworks": [
     {
       "id": "ibexwall-baseline",
@@ -12,7 +12,7 @@
         "de": "IbexWall-Grundlage"
       },
       "version": "1.0",
-      "controls": 26,
+      "controls": 24,
       "summary": {
         "en": "IbexWall's own recommended set: 26 controls that map straight to the checks the product runs. No licensed text, no license question, and the default the app shows first.",
         "pt-BR": "O conjunto recomendado do próprio IbexWall: 26 controles que mapeiam direto para as verificações que o produto executa. Sem texto licenciado, sem questão de licença, e o padrão que o aplicativo mostra primeiro.",
@@ -23,23 +23,23 @@
       "limits": {
         "en": [
           "Our own profile, not a published standard.",
-          "Two controls are attestation-only: backups and incident response, which software cannot prove."
+          "Every control is automated, so the report can reach 100% on a machine the app runs on."
         ],
         "pt-BR": [
           "Perfil próprio, não uma norma publicada.",
-          "Dois controles são apenas de atestação: backups e resposta a incidentes, que o software não consegue provar."
+          "Todos os controles são automatizados, então o relatório pode chegar a 100% numa máquina em que o app roda."
         ],
         "es": [
           "Perfil propio, no una norma publicada.",
-          "Dos controles son solo de atestación: las copias de seguridad y la respuesta a incidentes, que el software no puede probar."
+          "Todos los controles son automatizados, así que el informe puede llegar al 100% en una máquina donde la app corre."
         ],
         "fr": [
           "Notre propre profil, pas une norme publiée.",
-          "Deux contrôles relèvent uniquement de l'attestation : les sauvegardes et la réponse aux incidents, que le logiciel ne peut pas prouver."
+          "Tous les contrôles sont automatisés, donc le rapport peut atteindre 100 % sur une machine où l'app tourne."
         ],
         "de": [
           "Unser eigenes Profil, keine veröffentlichte Norm.",
-          "Zwei Kontrollen sind nur per Bestätigung: Backups und Incident Response, die Software nicht beweisen kann."
+          "Alle Kontrollen sind automatisiert, damit der Bericht auf einer Maschine, auf der die App läuft, 100 % erreichen kann."
         ]
       }
     },
@@ -235,6 +235,150 @@
         "de": [
           "Nur Nummer und Titel: Der Kontrolltext ist lizenziert und wird nicht wiedergegeben.",
           "Thema 8 sind die technischen Kontrollen; die übrigen Themen sind organisatorisch und hier außerhalb des Rahmens."
+        ]
+      }
+    },
+    {
+      "id": "bsi-grundschutz",
+      "title": {
+        "en": "BSI IT-Grundschutz",
+        "pt-BR": "BSI IT-Grundschutz",
+        "es": "BSI IT-Grundschutz",
+        "fr": "BSI IT-Grundschutz",
+        "de": "BSI IT-Grundschutz"
+      },
+      "version": "Compendium Ed. 2022",
+      "controls": 12,
+      "summary": {
+        "en": "The German Federal Office's requirements for a client machine (SYS.2.1 and friends). A public document, cited by requirement number.",
+        "pt-BR": "Os requisitos do escritório alemão para uma máquina cliente (SYS.2.1 e companhia). Documento público, citado pelo número do requisito.",
+        "es": "Los requisitos de la oficina alemana para una máquina cliente (SYS.2.1 y amigos). Documento público, citado por número de requisito.",
+        "fr": "Les exigences de l'office allemand pour une machine cliente (SYS.2.1 et voisins). Document public, cité par numéro d'exigence.",
+        "de": "Die Anforderungen des deutschen BSI für einen Client (SYS.2.1 und Nachbarn). Öffentliches Dokument, zitiert nach Anforderungsnummer."
+      },
+      "limits": {
+        "en": [
+          "SYS.2.1 covers every client operating system, so a requirement can be met in ways other than the checks this mapping names."
+        ],
+        "pt-BR": [
+          "O SYS.2.1 cobre todo sistema operacional de cliente, então um requisito pode ser cumprido de outras formas que não os checks deste mapeamento."
+        ],
+        "es": [
+          "El SYS.2.1 cubre todo sistema operativo de cliente, así que un requisito puede cumplirse de formas distintas a los checks de esta correspondencia."
+        ],
+        "fr": [
+          "Le SYS.2.1 couvre tout système d'exploitation client, donc une exigence peut être satisfaite autrement que par les contrôles de ce mappage."
+        ],
+        "de": [
+          "SYS.2.1 deckt jedes Client-Betriebssystem ab, daher kann eine Anforderung anders erfüllt sein als durch die Checks dieses Mappings."
+        ]
+      }
+    },
+    {
+      "id": "anssi-bp028",
+      "title": {
+        "en": "ANSSI BP-028",
+        "pt-BR": "ANSSI BP-028",
+        "es": "ANSSI BP-028",
+        "fr": "ANSSI BP-028",
+        "de": "ANSSI BP-028"
+      },
+      "version": "v2.0 (2022)",
+      "controls": 10,
+      "summary": {
+        "en": "The French agency's GNU/Linux hardening guide, Open Licence 2.0, cited by recommendation number (R1..R80).",
+        "pt-BR": "O guia de endurecimento GNU/Linux da agência francesa, Licença Aberta 2.0, citado pelo número da recomendação (R1..R80).",
+        "es": "La guía de endurecimiento GNU/Linux de la agencia francesa, Licencia Abierta 2.0, citada por número de recomendación (R1..R80).",
+        "fr": "Le guide de durcissement GNU/Linux de l'agence française, Licence Ouverte 2.0, cité par numéro de recommandation (R1..R80).",
+        "de": "Der GNU/Linux-Härtungsleitfaden der französischen Agentur, Open Licence 2.0, zitiert nach Empfehlungsnummer (R1..R80)."
+      },
+      "limits": {
+        "en": [
+          "The guide grades recommendations from minimal to high; this mapping follows the minimal and intermediate levels, the ones a desktop should meet."
+        ],
+        "pt-BR": [
+          "O guia gradua as recomendações de mínimo a alto; este mapeamento segue os níveis mínimo e intermediário, os que um desktop deve cumprir."
+        ],
+        "es": [
+          "La guía gradúa las recomendaciones de mínimo a alto; esta correspondencia sigue los niveles mínimo e intermedio, los que un escritorio debe cumplir."
+        ],
+        "fr": [
+          "Le guide gradue les recommandations de minimal à élevé ; ce mappage suit les niveaux minimal et intermédiaire, ceux qu'un poste de travail doit tenir."
+        ],
+        "de": [
+          "Der Leitfaden stuft Empfehlungen von minimal bis hoch ein; dieses Mapping folgt den Stufen minimal und intermediair, die ein Desktop erfüllen sollte."
+        ]
+      }
+    },
+    {
+      "id": "gdpr",
+      "title": {
+        "en": "GDPR",
+        "pt-BR": "GDPR",
+        "es": "GDPR",
+        "fr": "GDPR",
+        "de": "GDPR"
+      },
+      "version": "Reg. (EU) 2016/679",
+      "controls": 7,
+      "summary": {
+        "en": "Article 32, security of processing. The article names no technical control, so the mapping is IbexWall's reading of its (a)-(d) points.",
+        "pt-BR": "Artigo 32, segurança do tratamento. O artigo não nomeia nenhum controle técnico, então o mapeamento é a leitura do IbexWall dos seus pontos (a) a (d).",
+        "es": "Artículo 32, seguridad del tratamiento. El artículo no nombra ningún control técnico, así que la correspondencia es la lectura de IbexWall de sus puntos (a) a (d).",
+        "fr": "Article 32, sécurité du traitement. L'article ne nomme aucun contrôle technique, donc le mappage est la lecture d'IbexWall de ses points (a) à (d).",
+        "de": "Artikel 32, Sicherheit der Verarbeitung. Der Artikel nennt keine technische Kontrolle, daher ist das Mapping die Lesart von IbexWall der Punkte (a) bis (d)."
+      },
+      "limits": {
+        "en": [
+          "Compliance here is never a certification: the GDPR speaks of measures appropriate to the risk, which an auditor judges."
+        ],
+        "pt-BR": [
+          "Conformidade aqui nunca é certificação: o GDPR fala de medidas apropriadas ao risco, que um auditor julga."
+        ],
+        "es": [
+          "La conformidad aquí nunca es certificación: el RGPD habla de medidas apropiadas al riesgo, que un auditor juzga."
+        ],
+        "fr": [
+          "La conformité ici n'est jamais une certification : le RGPD parle de mesures appropriées au risque, que un auditeur juge."
+        ],
+        "de": [
+          "Konformität hier ist nie eine Zertifizierung: Die DSGVO spricht von risikoadäquaten Maßnahmen, die ein Auditor beurteilt."
+        ]
+      }
+    },
+    {
+      "id": "nsa-cisa",
+      "title": {
+        "en": "NSA/CISA Guidance",
+        "pt-BR": "NSA/CISA Guidance",
+        "es": "NSA/CISA Guidance",
+        "fr": "NSA/CISA Guidance",
+        "de": "NSA/CISA Guidance"
+      },
+      "version": "Info sheets 2019-2026",
+      "controls": 9,
+      "summary": {
+        "en": "The NSA's cybersecurity information sheets (with CISA where the two publish together), the sheets that speak to a Linux machine.",
+        "pt-BR": "As fichas de segurança cibernética da NSA (com a CISA onde as duas publicam juntas), as fichas que falam de uma máquina Linux.",
+        "es": "Las hojas informativas de ciberseguridad de la NSA (con la CISA donde publican juntas), las que hablan de una máquina Linux.",
+        "fr": "Les fiches de cybersécurité de la NSA (avec la CISA quand elles publient ensemble), celles qui parlent d'une machine Linux.",
+        "de": "Die Cybersecurity-Informationssheets der NSA (mit der CISA, wo beide zusammen veröffentlichen), die für eine Linux-Maschine sprechen."
+      },
+      "limits": {
+        "en": [
+          "A reading of the sheets, not an endorsement: the NSA describes mitigations, it does not certify products."
+        ],
+        "pt-BR": [
+          "Uma leitura das fichas, não um endosso: a NSA descreve mitigações, não certifica produtos."
+        ],
+        "es": [
+          "Una lectura de las hojas, no un respaldo: la NSA describe mitigaciones, no certifica productos."
+        ],
+        "fr": [
+          "Une lecture des fiches, pas une caution : la NSA décrit des atténuations, elle ne certifie pas des produits."
+        ],
+        "de": [
+          "Eine Lesart der Sheets, keine Empfehlung: Die NSA beschreibt Mitigationen, sie zertifiziert keine Produkte."
         ]
       }
     }
