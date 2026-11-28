@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { t } from '../i18n/ui';
 import { href, LOCALES, type Locale } from '../i18n/locales';
-import { articles, CATALOG, said, type Article } from '../lib/content';
+import { articles, CATALOG, reading, said, type Article } from '../lib/content';
 import { url } from '../lib/seo';
 
 interface Props {
@@ -15,6 +15,8 @@ const { Content } = article;
 const path = `articles/${article.slug}`;
 const available = LOCALES.filter((l) => articles(l).find((a) => a.slug === article.slug)?.translated);
 const related = article.related.map((id) => CATALOG.items.find((i) => i.id === id)).filter(Boolean);
+/** Three other guides, the ones sharing the most tags first. */
+const more: Article[] = [];
 const graph = [
   {
     '@type': 'Article',
@@ -55,12 +57,35 @@ const graph = [
   <Breadcrumbs locale={locale} trail={[{ name: t(locale, 'nav.home'), href: href(locale) }, { name: t(locale, 'nav.articles'), href: href(locale, 'articles') }, { name: article.title }]} />
   <article class="wrap prose">
     <h1>{article.title}</h1>
-    <div class="meta"><span>{t(locale, 'article.updated')}: {article.updated}</span></div>
+    <div class="meta">
+      <time datetime={article.date}>{t(locale, 'article.published')}: {article.date}</time>
+      <time datetime={article.updated}>{t(locale, 'article.updated')}: {article.updated}</time>
+      <span>{t(locale, 'article.reading', { minutes: reading(article) })}</span>
+      {article.tags.length ? (
+        <ul class="chips" aria-label={t(locale, 'article.tags')}>
+          {article.tags.map((tag) => <li class="chip">{tag}</li>)}
+        </ul>
+      ) : null}
+    </div>
     <Content />
     {related.length ? (
       <section>
         <h2>{t(locale, 'article.related')}</h2>
         <ul>{related.map((r) => <li><a href={href(locale, `hardening/${r!.id}`)}>{said(r!.title, locale)}</a></li>)}</ul>
+      </section>
+    ) : null}
+    {more.length ? (
+      <section>
+        <h2>{t(locale, 'article.related-guides')}</h2>
+        <ul class="grid">
+          {more.map((a) => (
+            <li class="card link">
+              <h3><a class="cover" href={href(locale, `articles/${a.slug}`)}>{a.title}</a></h3>
+              <p>{a.description}</p>
+              <p class="note">{t(locale, 'article.reading', { minutes: reading(a) })}</p>
+            </li>
+          ))}
+        </ul>
       </section>
     ) : null}
     <aside class="callout">

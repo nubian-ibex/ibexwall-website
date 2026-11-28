@@ -156,5 +156,8 @@
   "editions.amivuln.text": "A Amivuln procura CVEs conhecidos numa máquina Linux, localmente, com binários estáticos e pacotes. Do mesmo projeto, sob as mesmas regras: software livre, sem telemetria.",
   "editions.amivuln.cta": "Amivuln no GitHub",
   "footer.amivuln": "Amivuln, busca de CVEs (gratuita, de código aberto)",
-  "article.reading": "{ $minutes } min de leitura"
+  "article.reading": "{minutes} min de leitura",
+  "article.tags": "Assuntos",
+  "article.related-guides": "Mais guias",
+  "article.published": "Publicado"
 }

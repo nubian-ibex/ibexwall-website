@@ -156,5 +156,8 @@
   "editions.amivuln.text": "Amivuln cherche les CVE connus sur une machine Linux, en local, avec des binaires statiques et des paquets. Du même projet, aux mêmes conditions : logiciel libre, sans télémétrie.",
   "editions.amivuln.cta": "Amivuln sur GitHub",
   "footer.amivuln": "Amivuln, recherche de CVE (gratuite, libre)",
-  "article.reading": "{ $minutes } min de lecture"
+  "article.reading": "{minutes} min de lecture",
+  "article.tags": "Sujets",
+  "article.related-guides": "Autres guides",
+  "article.published": "Publié"
 }

@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Faq from '../components/Faq.astro';
 import { t } from '../i18n/ui';
 import { DOCS, href, REPO, SITE, type Locale } from '../i18n/locales';
-import { articles, CATALOG, said } from '../lib/content';
+import { articles, CATALOG, reading, said } from '../lib/content';
 import { shot } from '../lib/shots';
 import { url } from '../lib/seo';
 
@@ -131,6 +131,7 @@ const graph = [
           <li class="card link">
             <h3><a class="cover" href={href(locale, `articles/${a.slug}`)}>{a.title}</a></h3>
             <p>{a.description}</p>
+          <p class="note">{t(locale, 'article.reading', { minutes: reading(a) })}</p>
           </li>
         ))}
       </ul>

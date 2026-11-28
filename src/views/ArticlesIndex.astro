@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { t } from '../i18n/ui';
 import { href, type Locale } from '../i18n/locales';
-import { articles } from '../lib/content';
+import { articles, reading } from '../lib/content';
 import { url } from '../lib/seo';
 
 interface Props {
@@ -32,7 +32,7 @@ const graph = [
         <li class="card link">
           <h2 style="font-size:1.2rem;margin-top:0"><a class="cover" href={href(locale, `articles/${a.slug}`)}>{a.title}</a></h2>
           <p>{a.description}</p>
-          <p class="note">{t(locale, 'article.updated')}: {a.updated}</p>
+          <p class="note">{t(locale, 'article.updated')}: {a.updated} · {t(locale, 'article.reading', { minutes: reading(a) })}</p>
         </li>
       ))}
     </ul>

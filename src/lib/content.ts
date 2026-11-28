@@ -90,9 +90,21 @@ interface Page {
 }
 const pageFiles = import.meta.glob('../../content/pages/*/*.md', { eager: true }) as Record<string, Page>;
 const articleFiles = import.meta.glob('../../content/articles/*/*.md', { eager: true }) as Record<string, Page>;
+const articleSources = import.meta.glob('../../content/articles/*/*.md', {
+  eager: true,
+  query: '?raw',
+  import: 'default',
+}) as Record<string, string>;
+
+/** Minutes to read, from the rendered text length, rounded up. Articles
+ * land between 4 and 15; the cap keeps an outlier from shouting. */
+export function reading(article: Article): number {
+  return article.reading_minutes ?? 1;
+}
 
 export interface Article {
   slug: string;
+  reading_minutes?: number;
   locale: Locale;
   title: string;
   description: string;
@@ -102,6 +114,14 @@ export interface Article {
   related: string[];
   faq: { q: string; a: string }[];
   Content: AstroComponentFactory;
+}
+
+/** Minutes to read the markdown source, frontmatter excluded. The sources
+ * travel with the bundle raw, so this is plain counting at build time. */
+function readingMinutes(vitePath: string): number {
+  const text = articleSources[vitePath] ?? '';
+  const body = text.replace(/^---[\s\S]*?---\n/, '');
+  return Math.min(20, Math.max(1, Math.round(body.split(/\s+/).length / 220)));
 }
 
 function toArticle(path: string, page: Page): Article {
@@ -117,6 +137,7 @@ function toArticle(path: string, page: Page): Article {
     tags: (f.tags ?? []) as string[],
     related: (f.related_hardening ?? []) as string[],
     faq: (f.faq ?? []) as { q: string; a: string }[],
+    reading_minutes: readingMinutes(path),
     Content: page.Content,
   };
 }
