@@ -42,9 +42,9 @@ Medido em 27/12/2026 em curl, OpenSSL e glibc ou musl, contra um gabarito montad
 | Imagens | amivuln: encontrados, falsos, perdidos | Grype | Trivy |
 | --- | --- | --- | --- |
 | Debian 12.0 e Rocky Linux 9.3 (218 CVEs) | 214, 57, 4 | 214, 57, 4 | 187, 56, 31 |
-| Ubuntu 24.04, Alpine 3.22 e AlmaLinux 9.5 (329 CVEs) | 267, 143, 62 | 315, 97, 14 | 242, 74, 87 |
+| Ubuntu 24.04, Alpine 3.22 e AlmaLinux 9.5 (329 CVEs) | 267, 98, 62 | 315, 97, 14 | 242, 74, 87 |
 
-No segundo conjunto a amivuln, na versão 1.10.0, vai pior que o Grype: um defeito conhecido no Ubuntu acrescenta falsos positivos, o Alpine não lista CVEs que ainda não têm correção e o AlmaLinux deixa de fora algumas correções. [Método, números e limites](/amivuln/benchmark.html).
+No segundo conjunto a amivuln ainda perde mais CVEs que o Grype, principalmente porque o Alpine não lista CVEs que ainda não têm correção; a saída informa isso. Os números de Ubuntu e AlmaLinux são das correções publicadas na amivuln 1.10.2, os de Alpine, da 1.10.0. [Método, números e limites](/amivuln/benchmark.html).
 
 O projeto tem um único mantenedor e ainda não passou por uma revisão de segurança independente.
 
