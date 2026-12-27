@@ -155,7 +155,7 @@
   "editions.docs": "Vea cómo funciona el modo gestionado",
   "editions.amivuln.title": "También gratuita, también de código abierto",
   "editions.amivuln.text": "Amivuln busca CVE conocidos en una máquina Linux, localmente, con binarios estáticos y paquetes. Del mismo proyecto, bajo las mismas reglas: software libre, sin telemetría.",
-  "editions.amivuln.cta": "Amivuln en GitHub",
+  "editions.amivuln.cta": "Sobre amivuln",
   "footer.amivuln": "Amivuln, búsqueda de CVE (gratuita, de código abierto)",
   "article.reading": "{minutes} min de lectura",
   "article.tags": "Temas",

@@ -30,8 +30,12 @@ expect(res.headers.get('cache-control') === 'max-age=600', 'cache-control is kep
 for (const h of ['set-cookie', 'server', 'x-github-request-id']) expect(!res.headers.has(h), `${h} must be dropped`);
 expect(res.headers.get('x-content-type-options') === 'nosniff', 'nosniff is added');
 
-res = await get('/amivuln/', 'HEAD');
+res = await get('/amivuln/index.html', 'HEAD');
 expect(res.status === 200, 'HEAD is allowed');
+
+seen = undefined;
+res = await onRequest({ request: new Request('https://ibexwall.com/amivuln/'), next: async () => new Response('product') });
+expect((await res.text()) === 'product' && seen === undefined, 'the product page is served by this site');
 
 for (const method of ['POST', 'PUT', 'DELETE']) {
   res = await onRequest({ request: new Request('https://ibexwall.com/amivuln/', { method, body: 'x' }) });

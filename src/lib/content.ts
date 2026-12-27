@@ -155,7 +155,7 @@ export function articles(locale: Locale): (Article & { translated: boolean })[] 
     .sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
 }
 
-export const PAGE_SLUGS = ['download', 'security', 'privacy', 'about'] as const;
+export const PAGE_SLUGS = ['download', 'security', 'privacy', 'about', 'amivuln'] as const;
 export interface SitePage {
   slug: string;
   title: string;

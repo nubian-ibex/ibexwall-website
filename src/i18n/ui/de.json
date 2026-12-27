@@ -155,7 +155,7 @@
   "editions.docs": "Lesen Sie, wie der verwaltete Modus funktioniert",
   "editions.amivuln.title": "Ebenso kostenlos, ebenso quelloffen",
   "editions.amivuln.text": "Amivuln durchsucht eine Linux-Maschine lokal nach bekannten CVEs, mit statischen Binärdateien und Paketen. Aus demselben Projekt, zu denselben Bedingungen: freie Software, keine Telemetrie.",
-  "editions.amivuln.cta": "Amivuln auf GitHub",
+  "editions.amivuln.cta": "Über amivuln",
   "footer.amivuln": "Amivuln, CVE-Suche (kostenlos, quelloffen)",
   "article.reading": "{minutes} Min. Lesezeit",
   "article.tags": "Themen",

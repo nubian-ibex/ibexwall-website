@@ -155,7 +155,7 @@
   "editions.docs": "Voir comment fonctionne le mode géré",
   "editions.amivuln.title": "Aussi gratuite, aussi libre",
   "editions.amivuln.text": "Amivuln cherche les CVE connus sur une machine Linux, en local, avec des binaires statiques et des paquets. Du même projet, aux mêmes conditions : logiciel libre, sans télémétrie.",
-  "editions.amivuln.cta": "Amivuln sur GitHub",
+  "editions.amivuln.cta": "À propos d'amivuln",
   "footer.amivuln": "Amivuln, recherche de CVE (gratuite, libre)",
   "article.reading": "{minutes} min de lecture",
   "article.tags": "Sujets",

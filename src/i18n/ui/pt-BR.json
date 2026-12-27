@@ -155,7 +155,7 @@
   "editions.docs": "Veja como funciona o modo gerenciado",
   "editions.amivuln.title": "Também gratuita, também de código aberto",
   "editions.amivuln.text": "A Amivuln procura CVEs conhecidos numa máquina Linux, localmente, com binários estáticos e pacotes. Do mesmo projeto, sob as mesmas regras: software livre, sem telemetria.",
-  "editions.amivuln.cta": "Amivuln no GitHub",
+  "editions.amivuln.cta": "Conheça a amivuln",
   "footer.amivuln": "Amivuln, busca de CVEs (gratuita, de código aberto)",
   "article.reading": "{minutes} min de leitura",
   "article.tags": "Assuntos",

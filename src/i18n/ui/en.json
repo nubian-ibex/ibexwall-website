@@ -155,7 +155,7 @@
   "editions.docs": "Read how managed mode works",
   "editions.amivuln.title": "Also free, also open source",
   "editions.amivuln.text": "Amivuln scans a Linux machine for known CVEs, locally, with static binaries and packages. From the same project, under the same terms: free software, no telemetry.",
-  "editions.amivuln.cta": "Amivuln on GitHub",
+  "editions.amivuln.cta": "About amivuln",
   "footer.amivuln": "Amivuln, CVE scanning (free, open source)",
   "article.reading": "{minutes} min read",
   "article.tags": "Topics",
