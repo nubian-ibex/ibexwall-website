@@ -30,7 +30,12 @@ IbexWall does not protect a computer from someone who already has root on it, an
 
 ## The release key
 
-The key that signs releases will be published here and in the repository before version 1.0 is released. Until then the packages built by the project's tests are signed with a development key that is not valid for a release.
+Releases are signed with the key below (minisign). It is the same key the daemon embeds: a plugin manifest or a release file that does not verify against it is refused. Check it against this page before trusting what it signed.
+
+```
+untrusted comment: ibexwall release key
+RWQSvvDtzkN90T6O/MlR50ZWxrlrEtkmgfl6oc1YRzOByGV6rKFfADv+
+```
 
 ## Report a vulnerability
 

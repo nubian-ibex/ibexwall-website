@@ -1,7 +1,7 @@
 ---
 title: "Sécurité"
 description: "Comment IbexWall est conçu pour mériter la confiance : plans et points de restauration, plugins et versions signés, plugins en bac à sable, services confinés, et signalement d'une vulnérabilité."
-updated: 2026-11-06
+updated: 2026-11-29
 ---
 
 Un outil de sécurité doit être plus sûr que l'ordinateur qu'il protège. Cette page liste ce qu'IbexWall fait pour cela, et ce qu'il ne prétend pas faire.
@@ -30,7 +30,12 @@ IbexWall ne protège pas un ordinateur contre quelqu'un qui a déjà les droits 
 
 ## La clé de version
 
-La clé qui signe les versions sera publiée ici et dans le dépôt avant la sortie de la version 1.0. D'ici là, les paquets construits par les tests du projet sont signés avec une clé de développement qui n'est pas valable pour une version.
+Les versions sont signées avec la clé ci-dessous (minisign). C'est la même clé que le démon intègre : un manifeste de plugin ou un fichier de version qui ne vérifie pas contre elle est refusé. Comparez-la avec cette page avant de faire confiance à ce qu'elle a signé.
+
+```
+untrusted comment: ibexwall release key
+RWQSvvDtzkN90T6O/MlR50ZWxrlrEtkmgfl6oc1YRzOByGV6rKFfADv+
+```
 
 ## Signaler une vulnérabilité
 

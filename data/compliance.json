@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "reviewed": "2026-11-06",
+  "version": 2,
+  "reviewed": "2026-11-28",
   "frameworks": [
     {
       "id": "ibexwall-baseline",
@@ -12,34 +12,34 @@
         "de": "IbexWall-Grundlage"
       },
       "version": "1.0",
-      "controls": 26,
+      "controls": 24,
       "summary": {
-        "en": "IbexWall's own recommended set: 26 controls that map straight to the checks the product runs. No licensed text, no license question, and the default the app shows first.",
-        "pt-BR": "O conjunto recomendado do próprio IbexWall: 26 controles que mapeiam direto para as verificações que o produto executa. Sem texto licenciado, sem questão de licença, e o padrão que o aplicativo mostra primeiro.",
-        "es": "El conjunto recomendado del propio IbexWall: 26 controles que se corresponden directamente con las comprobaciones que ejecuta el producto. Sin texto licenciado, sin cuestión de licencia, y el predeterminado que la aplicación muestra primero.",
-        "fr": "L'ensemble recommandé d'IbexWall : 26 contrôles qui correspondent directement aux contrôles exécutés par le produit. Aucun texte sous licence, aucune question de licence, et le profil affiché en premier par l'application.",
-        "de": "Der eigene empfohlene Satz von IbexWall: 26 Kontrollen, die direkt den Prüfungen entsprechen, die das Produkt ausführt. Kein lizenzierter Text, keine Lizenzfrage, und der Standard, den die App zuerst zeigt."
+        "en": "IbexWall's own recommended set: 24 controls that map straight to the checks the product runs. No licensed text, no license question, and the default the app shows first.",
+        "pt-BR": "O conjunto recomendado do próprio IbexWall: 24 controles que mapeiam direto para as verificações que o produto executa. Sem texto licenciado, sem questão de licença, e o padrão que o aplicativo mostra primeiro.",
+        "es": "El conjunto recomendado del propio IbexWall: 24 controles que se corresponden directamente con las comprobaciones que ejecuta el producto. Sin texto licenciado, sin cuestión de licencia, y el predeterminado que la aplicación muestra primero.",
+        "fr": "L'ensemble recommandé d'IbexWall : 24 contrôles qui correspondent directement aux contrôles exécutés par le produit. Aucun texte sous licence, aucune question de licence, et le profil affiché en premier par l'application.",
+        "de": "Der eigene empfohlene Satz von IbexWall: 24 Kontrollen, die direkt den Prüfungen entsprechen, die das Produkt ausführt. Kein lizenzierter Text, keine Lizenzfrage, und der Standard, den die App zuerst zeigt."
       },
       "limits": {
         "en": [
           "Our own profile, not a published standard.",
-          "Two controls are attestation-only: backups and incident response, which software cannot prove."
+          "Every control is automated. Some depend on how the machine was installed, such as disk encryption and Secure Boot, which the app cannot change."
         ],
         "pt-BR": [
           "Perfil próprio, não uma norma publicada.",
-          "Dois controles são apenas de atestação: backups e resposta a incidentes, que o software não consegue provar."
+          "Todos os controles são automatizados. Alguns dependem de como a máquina foi instalada, como a criptografia de disco e o Secure Boot, que o aplicativo não muda."
         ],
         "es": [
           "Perfil propio, no una norma publicada.",
-          "Dos controles son solo de atestación: las copias de seguridad y la respuesta a incidentes, que el software no puede probar."
+          "Todos los controles son automatizados. Algunos dependen de cómo se instaló el equipo, como el cifrado de disco y Secure Boot, que la aplicación no puede cambiar."
         ],
         "fr": [
           "Notre propre profil, pas une norme publiée.",
-          "Deux contrôles relèvent uniquement de l'attestation : les sauvegardes et la réponse aux incidents, que le logiciel ne peut pas prouver."
+          "Tous les contrôles sont automatisés. Certains dépendent de l'installation de la machine, comme le chiffrement du disque et Secure Boot, que l'application ne peut pas changer."
         ],
         "de": [
           "Unser eigenes Profil, keine veröffentlichte Norm.",
-          "Zwei Kontrollen sind nur per Bestätigung: Backups und Incident Response, die Software nicht beweisen kann."
+          "Alle Kontrollen sind automatisiert. Einige hängen davon ab, wie der Rechner installiert wurde, etwa Festplattenverschlüsselung und Secure Boot, die die App nicht ändern kann."
         ]
       }
     },
@@ -96,32 +96,32 @@
       "version": "4.893/2021, amended by 5.274/2025",
       "controls": 14,
       "summary": {
-        "en": "Article 3, paragraph 2, raised to 14 items by the 2025 amendment. The host gives evidence for nine automated items; the other five are organizational and carry an attestation control.",
-        "pt-BR": "Artigo 3º, § 2º, ampliado para 14 itens pela alteração de 2025. O computador fornece evidência para nove itens automatizados; os outros cinco são organizacionais e carregam um controle de atestação.",
-        "es": "Artículo 3, párrafo 2, ampliado a 14 puntos por la enmienda de 2025. El equipo aporta evidencia para nueve puntos automatizados; los otros cinco son organizativos y llevan un control de atestación.",
-        "fr": "Article 3, paragraphe 2, porté à 14 points par la modification de 2025. La machine apporte la preuve de neuf points automatisés ; les cinq autres sont organisationnels et portent un contrôle d'attestation.",
-        "de": "Artikel 3, Absatz 2, durch die Änderung von 2025 auf 14 Punkte erhöht. Der Rechner belegt neun automatisierte Punkte; die anderen fünf sind organisatorisch und tragen eine Bestätigungskontrolle."
+        "en": "Article 3, paragraph 2, raised to 14 items by the 2025 amendment. The host gives evidence for eight automated items; the other six are organizational and carry an attestation control.",
+        "pt-BR": "Artigo 3º, § 2º, ampliado para 14 itens pela alteração de 2025. O computador fornece evidência para oito itens automatizados; os outros seis são organizacionais e carregam um controle de atestação.",
+        "es": "Artículo 3, párrafo 2, ampliado a 14 puntos por la enmienda de 2025. El equipo aporta evidencia para ocho puntos automatizados; los otros seis son organizativos y llevan un control de atestación.",
+        "fr": "Article 3, paragraphe 2, porté à 14 points par la modification de 2025. La machine apporte la preuve de huit points automatisés ; les six autres sont organisationnels et portent un contrôle d'attestation.",
+        "de": "Artikel 3, Absatz 2, durch die Änderung von 2025 auf 14 Punkte erhöht. Der Rechner belegt acht automatisierte Punkte; die anderen sechs sind organisatorisch und tragen eine Bestätigungskontrolle."
       },
       "limits": {
         "en": [
           "The earlier specification predates the amendment, which raised the list to 14 items.",
-          "Five items are organizational (leak prevention, backups, certificates, interfaces, threat intelligence) and need a person's attestation."
+          "Six items are organizational (leak prevention, traceability, backups, certificates, interfaces, threat intelligence) and need a person's attestation."
         ],
         "pt-BR": [
           "A especificação anterior é anterior à alteração, que elevou a lista para 14 itens.",
-          "Cinco itens são organizacionais (prevenção de vazamento, backups, certificados, interfaces, inteligência de ameaças) e precisam da atestação de uma pessoa."
+          "Seis itens são organizacionais (prevenção de vazamento, rastreabilidade, backups, certificados, interfaces, inteligência de ameaças) e precisam da atestação de uma pessoa."
         ],
         "es": [
           "La especificación anterior es anterior a la enmienda, que elevó la lista a 14 puntos.",
-          "Cinco puntos son organizativos (prevención de fugas, copias, certificados, interfaces, inteligencia de amenazas) y requieren la atestación de una persona."
+          "Seis puntos son organizativos (prevención de fugas, trazabilidad, copias, certificados, interfaces, inteligencia de amenazas) y requieren la atestación de una persona."
         ],
         "fr": [
           "La spécification antérieure est antérieure à la modification, qui a porté la liste à 14 points.",
-          "Cinq points sont organisationnels (prévention des fuites, sauvegardes, certificats, interfaces, renseignement sur les menaces) et demandent l'attestation d'une personne."
+          "Six points sont organisationnels (prévention des fuites, traçabilité, sauvegardes, certificats, interfaces, renseignement sur les menaces) et demandent l'attestation d'une personne."
         ],
         "de": [
           "Die frühere Spezifikation liegt vor der Änderung, die die Liste auf 14 Punkte anhob.",
-          "Fünf Punkte sind organisatorisch (Leak-Prävention, Backups, Zertifikate, Schnittstellen, Bedrohungsaufklärung) und brauchen die Bestätigung einer Person."
+          "Sechs Punkte sind organisatorisch (Leak-Prävention, Nachvollziehbarkeit, Backups, Zertifikate, Schnittstellen, Bedrohungsaufklärung) und brauchen die Bestätigung einer Person."
         ]
       }
     },
@@ -235,6 +235,165 @@
         "de": [
           "Nur Nummer und Titel: Der Kontrolltext ist lizenziert und wird nicht wiedergegeben.",
           "Thema 8 sind die technischen Kontrollen; die übrigen Themen sind organisatorisch und hier außerhalb des Rahmens."
+        ]
+      }
+    },
+    {
+      "id": "bsi-grundschutz",
+      "title": {
+        "en": "BSI IT-Grundschutz",
+        "pt-BR": "BSI IT-Grundschutz",
+        "es": "BSI IT-Grundschutz",
+        "fr": "BSI IT-Grundschutz",
+        "de": "BSI IT-Grundschutz"
+      },
+      "version": "Compendium Ed. 2022",
+      "controls": 18,
+      "summary": {
+        "en": "The German Federal Office's requirements for a Linux client: modules SYS.2.3 and SYS.2.1, with OPS.1.1.3 and OPS.1.1.5, cited by requirement number from the official English Compendium.",
+        "pt-BR": "Os requisitos do escritório federal alemão para um cliente Linux: módulos SYS.2.3 e SYS.2.1, com OPS.1.1.3 e OPS.1.1.5, citados pelo número do requisito no Compêndio oficial em inglês.",
+        "es": "Los requisitos de la oficina federal alemana para un cliente Linux: módulos SYS.2.3 y SYS.2.1, con OPS.1.1.3 y OPS.1.1.5, citados por número de requisito del Compendio oficial en inglés.",
+        "fr": "Les exigences de l'office fédéral allemand pour un poste client Linux : modules SYS.2.3 et SYS.2.1, avec OPS.1.1.3 et OPS.1.1.5, citées par numéro d'exigence du Compendium officiel en anglais.",
+        "de": "Die Anforderungen des BSI an einen Linux-Client: die Bausteine SYS.2.3 und SYS.2.1 mit OPS.1.1.3 und OPS.1.1.5, zitiert nach Anforderungsnummer aus der offiziellen englischen Ausgabe des Kompendiums."
+      },
+      "limits": {
+        "en": [
+          "Edition 2022, the English edition we mapped.",
+          "A check usually covers a part of a requirement, never all of it."
+        ],
+        "pt-BR": [
+          "Edição 2022, a edição em inglês que mapeamos.",
+          "Uma verificação em geral cobre parte de um requisito, nunca ele inteiro."
+        ],
+        "es": [
+          "Edición 2022, la edición en inglés que hemos mapeado.",
+          "Una comprobación suele cubrir una parte de un requisito, nunca su totalidad."
+        ],
+        "fr": [
+          "Édition 2022, l'édition anglaise que nous avons mise en correspondance.",
+          "Un contrôle couvre en général une partie d'une exigence, jamais sa totalité."
+        ],
+        "de": [
+          "Ausgabe 2022, die englische Ausgabe, die wir zugeordnet haben.",
+          "Eine Prüfung deckt meist nur einen Teil einer Anforderung ab, nie das Ganze."
+        ]
+      }
+    },
+    {
+      "id": "anssi-bp028",
+      "title": {
+        "en": "ANSSI BP-028",
+        "pt-BR": "ANSSI BP-028",
+        "es": "ANSSI BP-028",
+        "fr": "ANSSI BP-028",
+        "de": "ANSSI BP-028"
+      },
+      "version": "v2.0 (2022)",
+      "controls": 15,
+      "summary": {
+        "en": "The French agency's GNU/Linux hardening guide (v2.0), published under the Licence Ouverte 2.0 and cited by recommendation number.",
+        "pt-BR": "O guia de endurecimento GNU/Linux da agência francesa (v2.0), publicado sob a Licence Ouverte 2.0 e citado pelo número da recomendação.",
+        "es": "La guía de endurecimiento GNU/Linux de la agencia francesa (v2.0), publicada bajo la Licence Ouverte 2.0 y citada por número de recomendación.",
+        "fr": "Le guide de durcissement GNU/Linux de l'ANSSI (v2.0), publié sous Licence Ouverte 2.0 et cité par numéro de recommandation.",
+        "de": "Der GNU/Linux-Härtungsleitfaden der französischen Agentur (v2.0), veröffentlicht unter der Licence Ouverte 2.0 und nach Empfehlungsnummer zitiert."
+      },
+      "limits": {
+        "en": [
+          "The guide grades its recommendations from minimal to high; this is a selection of them.",
+          "A check usually covers a part of a requirement, never all of it."
+        ],
+        "pt-BR": [
+          "O guia gradua as recomendações de mínimo a alto; aqui está uma seleção delas.",
+          "Uma verificação em geral cobre parte de um requisito, nunca ele inteiro."
+        ],
+        "es": [
+          "La guía gradúa sus recomendaciones de mínimo a alto; esto es una selección.",
+          "Una comprobación suele cubrir una parte de un requisito, nunca su totalidad."
+        ],
+        "fr": [
+          "Le guide gradue ses recommandations de minimal à élevé ; il s'agit ici d'une sélection.",
+          "Un contrôle couvre en général une partie d'une exigence, jamais sa totalité."
+        ],
+        "de": [
+          "Der Leitfaden stuft seine Empfehlungen von minimal bis hoch ein; dies ist eine Auswahl.",
+          "Eine Prüfung deckt meist nur einen Teil einer Anforderung ab, nie das Ganze."
+        ]
+      }
+    },
+    {
+      "id": "gdpr",
+      "title": {
+        "en": "GDPR",
+        "pt-BR": "GDPR",
+        "es": "GDPR",
+        "fr": "GDPR",
+        "de": "GDPR"
+      },
+      "version": "Reg. (EU) 2016/679",
+      "controls": 7,
+      "summary": {
+        "en": "Article 32, security of processing. The article names no technical control, so the mapping is IbexWall's reading of its (a)-(d) points.",
+        "pt-BR": "Artigo 32, segurança do tratamento. O artigo não nomeia nenhum controle técnico, então o mapeamento é a leitura do IbexWall dos seus pontos (a) a (d).",
+        "es": "Artículo 32, seguridad del tratamiento. El artículo no nombra ningún control técnico, así que la correspondencia es la lectura de IbexWall de sus puntos (a) a (d).",
+        "fr": "Article 32, sécurité du traitement. L'article ne nomme aucun contrôle technique, donc le mappage est la lecture d'IbexWall de ses points (a) à (d).",
+        "de": "Artikel 32, Sicherheit der Verarbeitung. Der Artikel nennt keine technische Kontrolle, daher ist das Mapping die Lesart von IbexWall der Punkte (a) bis (d)."
+      },
+      "limits": {
+        "en": [
+          "Compliance here is never a certification: the GDPR speaks of measures appropriate to the risk, which an auditor judges."
+        ],
+        "pt-BR": [
+          "Conformidade aqui nunca é certificação: o GDPR fala de medidas apropriadas ao risco, que um auditor julga."
+        ],
+        "es": [
+          "La conformidad aquí nunca es certificación: el RGPD habla de medidas apropiadas al riesgo, que un auditor juzga."
+        ],
+        "fr": [
+          "La conformité ici n'est jamais une certification : le RGPD parle de mesures appropriées au risque, que un auditeur juge."
+        ],
+        "de": [
+          "Konformität hier ist nie eine Zertifizierung: Die DSGVO spricht von risikoadäquaten Maßnahmen, die ein Auditor beurteilt."
+        ]
+      }
+    },
+    {
+      "id": "nsa-cisa",
+      "title": {
+        "en": "NSA/CISA Guidance",
+        "pt-BR": "NSA/CISA Guidance",
+        "es": "NSA/CISA Guidance",
+        "fr": "NSA/CISA Guidance",
+        "de": "NSA/CISA Guidance"
+      },
+      "version": "AA23-278A (2023), UEFI CSI (2025)",
+      "controls": 10,
+      "summary": {
+        "en": "The joint NSA and CISA advisory AA23-278A on common misconfigurations, with the NSA information sheet on managing UEFI Secure Boot (2025).",
+        "pt-BR": "O alerta conjunto AA23-278A da NSA e da CISA sobre erros comuns de configuração, com a ficha da NSA sobre a gestão do UEFI Secure Boot (2025).",
+        "es": "El aviso conjunto AA23-278A de la NSA y la CISA sobre errores comunes de configuración, con la hoja informativa de la NSA sobre la gestión de UEFI Secure Boot (2025).",
+        "fr": "L'avis conjoint AA23-278A de la NSA et de la CISA sur les erreurs de configuration courantes, avec la fiche de la NSA sur la gestion de l'UEFI Secure Boot (2025).",
+        "de": "Die gemeinsame Warnung AA23-278A von NSA und CISA zu häufigen Fehlkonfigurationen, mit dem NSA-Informationsblatt zur Verwaltung von UEFI Secure Boot (2025)."
+      },
+      "limits": {
+        "en": [
+          "The advisory addresses large organisations and mostly discusses Windows, so this is our reading; network segmentation, shared folders and application allowlisting are not mapped.",
+          "Neither agency endorses this product."
+        ],
+        "pt-BR": [
+          "O alerta se dirige a grandes organizações e trata principalmente de Windows, então esta é a nossa leitura; segmentação de rede, pastas compartilhadas e listas de aplicativos permitidos não são mapeadas.",
+          "Nenhuma das duas agências endossa este produto."
+        ],
+        "es": [
+          "El aviso se dirige a grandes organizaciones y trata sobre todo de Windows, así que esta es nuestra lectura; la segmentación de red, las carpetas compartidas y las listas de aplicaciones permitidas no se mapean.",
+          "Ninguna de las dos agencias respalda este producto."
+        ],
+        "fr": [
+          "L'avis s'adresse aux grandes organisations et traite surtout de Windows ; il s'agit donc de notre lecture. La segmentation réseau, les partages et les listes d'applications autorisées ne sont pas couverts.",
+          "Aucune des deux agences ne cautionne ce produit."
+        ],
+        "de": [
+          "Die Warnung richtet sich an große Organisationen und behandelt vor allem Windows, dies ist also unsere Lesart; Netzsegmentierung, Netzfreigaben und Anwendungs-Positivlisten sind nicht zugeordnet.",
+          "Keine der beiden Behörden empfiehlt dieses Produkt."
         ]
       }
     }

@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Faq from '../components/Faq.astro';
 import { t } from '../i18n/ui';
 import { DOCS, href, REPO, SITE, type Locale } from '../i18n/locales';
-import { articles, CATALOG, said } from '../lib/content';
+import { articles, CATALOG, reading, said } from '../lib/content';
 import { shot } from '../lib/shots';
 import { url } from '../lib/seo';
 
@@ -56,8 +56,14 @@ const graph = [
           <a class="btn ghost" href={href(locale, 'hardening')}>{t(locale, 'hero.cta2')}</a>
         </div>
         <p class="note">{t(locale, 'hero.note')}</p>
+        <ul class="chips hero-chips" aria-label={t(locale, 'hero.title')}>
+          <li class="chip">{t(locale, 'hero.chip.free')}</li>
+          <li class="chip">{t(locale, 'hero.chip.private')}</li>
+          <li class="chip">{t(locale, 'hero.chip.signed')}</li>
+          <li class="chip">{t(locale, 'hero.chip.lang')}</li>
+        </ul>
       </div>
-      <figure class="shot">
+      <figure class="shot hero-shot">
         <img src={shot(locale, 'overview')} alt={t(locale, 'shot.overview')} width="1280" height="800" fetchpriority="high" />
       </figure>
     </div>
@@ -99,6 +105,26 @@ const graph = [
     </div>
   </section>
 
+  <section class="block alt">
+    <div class="wrap">
+      <h2>{t(locale, 'screens.title')}</h2>
+      <ul class="grid screens">
+        <li class="card">
+          <img src={shot(locale, 'apps')} alt={t(locale, 'shot.apps')} width="1280" height="800" loading="lazy" />
+          <p class="note">{t(locale, 'feature.ai.title')}</p>
+        </li>
+        <li class="card">
+          <img src={shot(locale, 'dns')} alt={t(locale, 'shot.dns')} width="1280" height="800" loading="lazy" />
+          <p class="note">{t(locale, 'feature.dns.title')}</p>
+        </li>
+        <li class="card">
+          <img src={shot(locale, 'firewall')} alt={t(locale, 'shot.firewall')} width="1280" height="800" loading="lazy" />
+          <p class="note">{t(locale, 'feature.firewall.title')}</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
   <section class="block">
     <div class="wrap">
       <h2>{t(locale, 'hardening.teaser.title')}</h2>
@@ -131,10 +157,37 @@ const graph = [
           <li class="card link">
             <h3><a class="cover" href={href(locale, `articles/${a.slug}`)}>{a.title}</a></h3>
             <p>{a.description}</p>
+          <p class="note">{t(locale, 'article.reading', { minutes: reading(a) })}</p>
           </li>
         ))}
       </ul>
       <p><a href={href(locale, 'articles')}>{t(locale, 'articles.more')}</a></p>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <h2>{t(locale, 'editions.title')}</h2>
+      <ul class="grid editions">
+        <li class="card edition">
+          <h3>{t(locale, 'editions.free')}</h3>
+          <p>{t(locale, 'editions.free.text')}</p>
+        </li>
+        <li class="card edition ent">
+          <h3>{t(locale, 'editions.ent')}</h3>
+          <p>{t(locale, 'editions.ent.text')}</p>
+          <p class="note">{t(locale, 'editions.ent.state')}</p>
+        </li>
+      </ul>
+      <p class="read emphasis">{t(locale, 'editions.both')}</p>
+      <div class="editions-more">
+        <a class="btn ghost" href="https://docs.ibexwall.com">{t(locale, 'editions.docs')}</a>
+      </div>
+      <aside class="card amivuln">
+        <h3>{t(locale, 'editions.amivuln.title')}</h3>
+        <p>{t(locale, 'editions.amivuln.text')}</p>
+        <p><a href={href(locale, 'amivuln')}>{t(locale, 'editions.amivuln.cta')}</a></p>
+      </aside>
     </div>
   </section>
 

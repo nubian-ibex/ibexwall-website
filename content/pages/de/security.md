@@ -1,7 +1,7 @@
 ---
 title: "Sicherheit"
 description: "Wie IbexWall gebaut ist, um Vertrauen zu verdienen: Pläne und Wiederherstellungspunkte, signierte Plugins und Releases, Sandboxes, eingegrenzte Dienste und Meldung von Schwachstellen."
-updated: 2026-11-06
+updated: 2026-11-29
 ---
 
 Ein Sicherheitswerkzeug muss sicherer sein als der Computer, den es schützt. Diese Seite listet auf, was IbexWall dafür tut und was es nicht behauptet.
@@ -30,7 +30,12 @@ IbexWall schützt einen Computer nicht vor jemandem, der darauf bereits root-Rec
 
 ## Der Release-Schlüssel
 
-Der Schlüssel, der Releases signiert, wird vor der Veröffentlichung von Version 1.0 hier und im Repository veröffentlicht. Bis dahin sind die Pakete aus den Tests des Projekts mit einem Entwicklungsschlüssel signiert, der für ein Release nicht gültig ist.
+Releases werden mit dem Schlüssel unten signiert (minisign). Es ist derselbe Schlüssel, den der Daemon einbettet: ein Plugin-Manifest oder eine Release-Datei, die daran nicht prüft, wird abgelehnt. Prüfen Sie ihn gegen diese Seite, bevor Sie dem vertrauen, was er signiert.
+
+```
+untrusted comment: ibexwall release key
+RWQSvvDtzkN90T6O/MlR50ZWxrlrEtkmgfl6oc1YRzOByGV6rKFfADv+
+```
 
 ## Eine Schwachstelle melden
 

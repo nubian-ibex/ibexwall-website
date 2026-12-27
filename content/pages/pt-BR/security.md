@@ -1,7 +1,7 @@
 ---
 title: "Segurança"
 description: "Como o IbexWall é construído para merecer confiança: planos e instantâneos, plugins e versões assinados, plugins isolados, serviços confinados e como relatar uma vulnerabilidade."
-updated: 2026-11-06
+updated: 2026-11-29
 ---
 
 Uma ferramenta de segurança precisa ser mais segura que o computador que protege. Esta página lista o que o IbexWall faz a respeito e o que ele não promete.
@@ -30,7 +30,12 @@ O IbexWall não protege um computador de quem já tem root nele e não pode torn
 
 ## A chave das versões
 
-A chave que assina as versões será publicada aqui e no repositório antes do lançamento da versão 1.0. Até lá, os pacotes gerados pelos testes do projeto são assinados com uma chave de desenvolvimento que não vale para uma versão oficial.
+As versões são assinadas com a chave abaixo (minisign). É a mesma chave que o daemon embute: um manifesto de plugin ou um arquivo de versão que não verifica contra ela é recusado. Confira-a contra esta página antes de confiar no que ela assinou.
+
+```
+untrusted comment: ibexwall release key
+RWQSvvDtzkN90T6O/MlR50ZWxrlrEtkmgfl6oc1YRzOByGV6rKFfADv+
+```
 
 ## Relatar uma vulnerabilidade
 
