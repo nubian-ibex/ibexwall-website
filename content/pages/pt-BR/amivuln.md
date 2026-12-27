@@ -37,7 +37,14 @@ Fedora, Arch Linux, Red Hat Enterprise Linux, Rocky Linux, AlmaLinux, Debian, Ub
 
 ## Qual é a precisão
 
-Em curl, OpenSSL e glibc nas imagens Debian 12.0 e Rocky Linux 9.3, contra um gabarito montado a partir dos avisos dos projetos originais e dos pacotes-fonte (27/12/2026), a amivuln encontrou 214 dos 218 CVEs que as afetam, com 57 falsos positivos. O Grype teve o mesmo resultado; o Trivy encontrou 187, com 56 falsos positivos. É uma amostra pequena, não uma afirmação sobre todos os pacotes. [Método, números e limites](/amivuln/benchmark.html).
+Medido em 27/12/2026 em curl, OpenSSL e glibc ou musl, contra um gabarito montado a partir dos avisos dos projetos originais e dos pacotes-fonte das distribuições. É uma amostra pequena, não uma afirmação sobre todos os pacotes.
+
+| Imagens | amivuln: encontrados, falsos, perdidos | Grype | Trivy |
+| --- | --- | --- | --- |
+| Debian 12.0 e Rocky Linux 9.3 (218 CVEs) | 214, 57, 4 | 214, 57, 4 | 187, 56, 31 |
+| Ubuntu 24.04, Alpine 3.22 e AlmaLinux 9.5 (329 CVEs) | 267, 143, 62 | 315, 97, 14 | 242, 74, 87 |
+
+No segundo conjunto a amivuln, na versão 1.10.0, vai pior que o Grype: um defeito conhecido no Ubuntu acrescenta falsos positivos, o Alpine não lista CVEs que ainda não têm correção e o AlmaLinux deixa de fora algumas correções. [Método, números e limites](/amivuln/benchmark.html).
 
 O projeto tem um único mantenedor e ainda não passou por uma revisão de segurança independente.
 
