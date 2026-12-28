@@ -33,7 +33,7 @@ result: complete
 
 ## Distribuições suportadas
 
-Fedora, Arch Linux, Red Hat Enterprise Linux, Rocky Linux, AlmaLinux, Debian, Ubuntu, Alpine, openSUSE e Gentoo. O que cada uma oferece varia: os resultados do RHEL 10 e do Rocky Linux 10 são um limite inferior, e os do AlmaLinux 10 são sempre incompletos. [Veja os detalhes da sua distribuição](/amivuln/pt/sources.html).
+Fedora, Arch Linux, Red Hat Enterprise Linux, Rocky Linux, AlmaLinux, Debian, Ubuntu, Alpine, openSUSE e Gentoo. O que cada uma oferece varia: os resultados do Fedora, do RHEL 10 e do Rocky Linux 10 são um limite inferior, e os do AlmaLinux 10 são sempre incompletos. [Veja os detalhes da sua distribuição](/amivuln/pt/sources.html).
 
 ## Qual é a precisão
 
