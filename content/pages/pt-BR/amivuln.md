@@ -1,7 +1,7 @@
 ---
 title: "amivuln: quais CVEs afetam este Linux"
 description: "A amivuln verifica um pacote, um arquivo, um contêiner ou um host Linux inteiro em busca de CVEs conhecidos, considerando os backports da distribuição. Livre, de código aberto, sem telemetria."
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 
 O número da versão não diz se você está vulnerável: as distribuições corrigem falhas de segurança sem mudar a versão do projeto original. A amivuln consulta os dados de segurança da própria distribuição, por isso não aponta o que já foi corrigido e mostra o que ainda não tem correção.
@@ -23,13 +23,13 @@ result: complete
 
 ## O que você recebe
 
-- **Backports considerados.** Quem decide é o status da distribuição, nunca um intervalo de versões do projeto original.
+- **Backports considerados.** Quem decide é o status da distribuição. Os dados do projeto original só entram onde ela não diz nada ou fala de outro build (CVEs que o Alpine não corrigiu e falhas trazidas por um rebase no RHEL), e o resultado indica quando.
 - **CVEs em aberto aparecem.** Quando a distribuição lista um CVE ainda sem correção, ele é informado assim.
 - **Sem falso "tudo certo".** Se uma fonte de dados falha, o resultado diz que está incompleto e o comando termina com erro.
 - **Prioridades.** CISA KEV e EPSS mostram o que está sendo explorado e quais atualizações removem mais risco.
 - **Hosts, contêineres e listas.** Pacotes instalados, contêineres podman e docker, SBOMs, listas de pacotes, bancos offline.
 - **Feita para automação.** JSON com schema publicado, SARIF, CycloneDX, OpenVEX, códigos de saída estáveis e uma GitHub Action.
-- **Privada.** Sem conta e sem telemetria. Para consultar um pacote, só o ecossistema, o nome e a versão são enviados.
+- **Privada.** Sem conta e sem telemetria. São enviados nomes de pacotes, versões e identificadores de CVEs e avisos, nada que identifique o host.
 
 ## Distribuições suportadas
 
@@ -37,14 +37,14 @@ Fedora, Arch Linux, Red Hat Enterprise Linux, Rocky Linux, AlmaLinux, Debian, Ub
 
 ## Qual é a precisão
 
-Medido em 27/12/2026 em curl, OpenSSL e glibc ou musl, contra um gabarito montado a partir dos avisos dos projetos originais e dos pacotes-fonte das distribuições. É uma amostra pequena, não uma afirmação sobre todos os pacotes.
+Medido em 28/12/2026 em curl, OpenSSL e glibc ou musl, em seis distribuições, contra um gabarito montado a partir dos avisos dos projetos originais e dos pacotes-fonte das distribuições. É uma amostra pequena, não uma afirmação sobre todos os pacotes.
 
 | Imagens | amivuln: encontrados, falsos, perdidos | Grype | Trivy |
 | --- | --- | --- | --- |
-| Debian 12.0 e Rocky Linux 9.3 (218 CVEs) | 214, 57, 4 | 214, 57, 4 | 187, 56, 31 |
-| Ubuntu 24.04, Alpine 3.22 e AlmaLinux 9.5 (329 CVEs) | 267, 98, 62 | 315, 97, 14 | 242, 74, 87 |
+| Debian 12.0, Rocky Linux 9.3, Ubuntu 24.04, Alpine 3.22 e AlmaLinux 9.5 (543 CVEs) | 525, 58, 18 | 525, 154, 18 | 428, 130, 115 |
+| Fedora 44 (152 CVEs) | 88, 1, 64 | 42, 0, 110 | sem dados de Fedora |
 
-No segundo conjunto a amivuln ainda perde mais CVEs que o Grype, principalmente porque o Alpine não lista CVEs que ainda não têm correção; a saída informa isso. Os números de Ubuntu e AlmaLinux são das correções publicadas na amivuln 1.10.2, os de Alpine, da 1.10.0. [Método, números e limites](/amivuln/benchmark.html).
+Duas ressalvas. A redução de falsos positivos em relação ao Grype vem do OpenSSL no Rocky e no AlmaLinux e é em parte consequência do método: a amivuln e o gabarito leem as mesmas faixas de versões do projeto original. E os dados do Alpine sobre curl e OpenSSL têm a mesma origem do gabarito. Esses números são da amivuln 1.12.0. [Método, números e limites](/amivuln/benchmark.html).
 
 O projeto tem um único mantenedor e ainda não passou por uma revisão de segurança independente.
 
