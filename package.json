@@ -22,7 +22,7 @@
     "astro": "^7.5.3",
     "chrome-launcher": "^1.2.3",
     "lighthouse": "^13.9.1",
-    "typescript": "^5.9.3"
+    "typescript": "^6.0.3"
   },
   "pnpm": {
     "overrides": {
